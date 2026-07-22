@@ -1,0 +1,147 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #081426, #102040, #1a1f4d);
+    color: white;
+    line-height: 1.6;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #09182f;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 2rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* FLOWER PHOTO CONTAINER */
+.photo-container::before {
+    content: "🌸 🌼 🌸";
+    display: block;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.photo-container::after {
+    content: "🌸 🌼 🌸";
+    display: block;
+    font-size: 2rem;
+    margin-top: 10px;
+}
+
+/* PROFILE PHOTO */
+.profile-pic {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+
+    display: block;
+    margin: 0 auto;
+
+    border: 5px solid white;
+
+    box-shadow:
+        0 0 0 8px #ffe4ec,
+        0 0 0 16px #ffc0cb,
+        0 0 0 24px #ffb6c1,
+        0 0 35px #ff69b4;
+
+    transition: all 0.4s ease;
+}
+
+.profile-pic:hover {
+    transform: scale(1.08) rotate(3deg);
+}
+
+/* HERO TEXT */
+.hero h1 {
+    font-size: 2.5rem;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 1.1rem;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 24px;
+    background-color: #38bdf8;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #0ea5e9;
+    transform: scale(1.05);
+}
+.footer {    width: 100%;    text-align: center;    padding: 20px;    margin-top: 50px;}
+footer p {   text-align: center;   margin: 0 auto;}
+/* CARDS */
+.card {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 25px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border-radius: 20px;
+
+    border: 1px solid rgba(255, 192, 203, 0.3);
+
+    backdrop-filter: blur(10px);
+
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 10px 25px rgba(255, 105, 180,
+
+
